@@ -1,0 +1,35 @@
+# виртуальное окружение
+venv/
+ENV/
+env/
+
+# кеши Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# логи и временные файлы
+*.log
+*.pot
+*.pyc
+*.swp
+*.swo
+*.tmp
+
+# конфиги и приватные данные
+config.py         # если там токен бота
+*.env             # если используешь dotenv
+
+# ОС-мусор
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Библиотеки, которые можно восстановить через requirements.txt
+*.egg-info/
+dist/
+build/
